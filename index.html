@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หนังสือแจ้งความประสงค์ใช้งานแพลตฟอร์มของสถาบันการแพทย์ฉุกเฉินแห่งชาติ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        @page {
+            size: A4;
+            margin: 0;
+        }
+
+        @media print {
+            body {
+                margin: 0;
+                padding: 0;
+                background-color: white !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            .page {
+                margin: 0;
+                padding: 10mm 20mm;
+                page-break-after: always;
+                box-shadow: none !important;
+                -webkit-box-shadow: none !important;
+                background: white !important;
+            }
+
+            .no-print {
+                display: none !important;
+            }
+
+            .section-2 {
+                page-break-before: always;
+                margin-top: 20mm !important;
+            }
+        }
+
+        body {
+            font-family: 'Sarabun', 'TH Sarabun New', sans-serif;
+            background-color: #f5f5f5;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .page {
+            width: 210mm;
+            min-height: 297mm;
+            background: white;
+            margin: 0 auto;
+            padding: 10mm 20mm;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            padding-bottom: 8px;
+            border-bottom: 3px solid #1e3a8a;
+            gap: 20px;
+        }
+
+        .header-left {
+            flex-shrink: 0;
+        }
+
+        .header-center {
+            flex: 1;
+        }
+
+        .logo {
+            width: 80px;
+            height: auto;
+        }
+
+        .doc-title {
+            color: #1e3a8a;
+            font-size: 20px;
+            font-weight: 700;
+            text-align: left;
+            margin-bottom: 5px;
+            line-height: 1.3;
+        }
+
+        .doc-subtitle {
+            color: #1e3a8a;
+            font-size: 16px;
+            font-weight: 600;
+            text-align: left;
+            line-height: 1.3;
+        }
+
+        .dotted-line {
+            display: inline-block;
+            border-bottom: 1px dotted #000;
+            min-width: 150px;
+        }
+
+        .dotted-line-long {
+            display: inline-block;
+            border-bottom: 1px dotted #000;
+            min-width: 400px;
+        }
+
+        .dotted-line-full {
+            border-bottom: 1px dotted #000;
+            width: 100%;
+            min-height: 20px;
+        }
+
+        .section {
+            margin-bottom: 8px;
+            page-break-inside: avoid;
+        }
+
+        .section-title {
+            background-color: #1e3a8a;
+            color: white;
+            padding: 5px 12px;
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            border-radius: 2px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 6px;
+        }
+
+        table td {
+            padding: 5px 10px;
+            border: 1px solid #333;
+            font-size: 15px;
+            vertical-align: top;
+        }
+
+        table td.label {
+            background-color: transparent;
+            font-weight: 600;
+            width: 35%;
+            color: #1e3a8a;
+        }
+
+        .checkbox-box {
+            width: 16px;
+            height: 16px;
+            border: 2px solid #1e3a8a;
+            display: inline-block;
+            margin-right: 8px;
+            vertical-align: middle;
+        }
+
+        .signature-section {
+            margin-top: 12px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            page-break-inside: avoid;
+        }
+
+        .signature-box {
+            border: 2px solid #1e3a8a;
+            padding: 8px;
+            min-height: 100px;
+        }
+
+        .signature-title {
+            font-weight: 700;
+            color: #1e3a8a;
+            margin-bottom: 8px;
+            font-size: 15px;
+            text-align: center;
+        }
+
+        .signature-line {
+            border-bottom: 1px dotted #000;
+            margin: 18px 15px 5px 15px;
+            min-height: 30px;
+        }
+
+        .signature-label {
+            text-align: center;
+            font-size: 15px;
+            margin-top: 5px;
+        }
+
+        .declaration {
+            background-color: #f8f9fa;
+            border: 1px solid #cbd5e1;
+            border-left: 4px solid #1e3a8a;
+            padding: 8px 10px;
+            margin: 10px 0;
+            font-size: 14px;
+            line-height: 1.4;
+            page-break-inside: avoid;
+        }
+
+        .declaration strong {
+            color: #1e3a8a;
+            font-size: 15px;
+        }
+
+        .contact-info {
+            margin-top: 10px;
+            padding: 6px;
+            background-color: transparent;
+            font-size: 13px;
+            color: #1e3a8a;
+            text-align: center;
+            border: 1px solid #1e3a8a;
+            border-radius: 3px;
+        }
+
+
+
+        .required {
+            color: #c0392b;
+            font-weight: 700;
+        }
+
+        .intro-text {
+            text-indent: 60px;
+            margin-bottom: 10px;
+            font-size: 15px;
+            line-height: 1.4;
+        }
+
+        .to-line {
+            margin-bottom: 12px;
+            font-size: 15px;
+        }
+
+        .print-button {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #1e3a8a;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 16px;
+            font-family: 'Sarabun', sans-serif;
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(30, 58, 138, 0.3);
+            transition: all 0.3s;
+            z-index: 1000;
+        }
+
+        .print-button:hover {
+            background-color: #1e40af;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(30, 58, 138, 0.4);
+        }
+
+        .date-line {
+            text-align: right;
+            margin-bottom: 10px;
+            font-size: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page">
+        <div class="header">
+            <div class="header-left">
+                <img src="logo-200.png" alt="NIEMS Logo" class="logo">
+            </div>
+            <div class="header-center">
+                <div class="doc-title">หนังสือแจ้งความประสงค์ใช้งานแพลตฟอร์ม</div>
+                <div class="doc-subtitle">สถาบันการแพทย์ฉุกเฉินแห่งชาติ (สพฉ.)</div>
+            </div>
+        </div>
+
+        <div class="date-line">
+            วันที่ <span class="dotted-line" style="min-width: 50px;"></span>
+            เดือน <span class="dotted-line" style="min-width: 120px;"></span>
+            พ.ศ. <span class="dotted-line" style="min-width: 80px;"></span>
+        </div>
+
+        <div class="intro-text" style="margin-top: 8px;">
+            ด้วยหน่วยงาน <span class="dotted-line-long"></span>
+            มีความประสงค์ขอเชื่อมต่อและใช้งานแพลตฟอร์มดิจิทัลของสถาบันการแพทย์ฉุกเฉินแห่งชาติ
+            เพื่อบูรณาการข้อมูลและยกระดับการให้บริการด้านการแพทย์ฉุกเฉิน จึงขอแจ้งรายละเอียดดังต่อไปนี้
+        </div>
+
+        <div class="section">
+            <div class="section-title">๑. ระบบที่ต้องการเชื่อมต่อ <span
+                    style="font-size: 13px; font-weight: 400;">(เลือกได้มากกว่า 1 ระบบ)</span></div>
+            <table>
+                <tr>
+                    <td style="padding: 10px;">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; font-size: 15px;">
+                            <div>
+                                <span class="checkbox-box"></span> <strong>ระบบ EMS Gateway</strong><br>
+                                <span
+                                    style="margin-left: 24px; font-size: 13px; color: #666;">(ระบบเชื่อมต่อข้อมูลการแพทย์ฉุกเฉิน)</span>
+                            </div>
+                            <div>
+                                <span class="checkbox-box"></span> <strong>ระบบ ETO Gateway</strong><br>
+                                <span
+                                    style="margin-left: 24px; font-size: 13px; color: #666;">(ระบบเชื่อมต่อข้อมูลรถพยาบาลฉุกเฉิน)</span>
+                            </div>
+                            <div>
+                                <span class="checkbox-box"></span> <strong>ระบบ AED Finder System</strong><br>
+                                <span
+                                    style="margin-left: 24px; font-size: 13px; color: #666;">(ระบบเครื่องกระตุกหัวใจอัตโนมัติ)</span>
+                            </div>
+                            <div>
+                                <span class="checkbox-box"></span> <strong>ระบบอื่น ๆ</strong> (โปรดระบุ)<br>
+                                <div style="margin-left: 24px; margin-top: 3px;">
+                                    <span class="dotted-line" style="min-width: 180px;"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section">
+            <div class="section-title">๒. รายละเอียดการร้องขอ</div>
+            <table>
+                <tr>
+                    <td class="label">ชื่อระบบที่มาเชื่อมต่อ <span class="required">*</span></td>
+                    <td>
+                        <div class="dotted-line-full"></div>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="label">ประเภทการร้องขอ <span class="required">*</span></td>
+                    <td>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 5px; font-size: 14px;">
+                            <div><span class="checkbox-box"></span> ขอใช้งานใหม่</div>
+                            <div><span class="checkbox-box"></span> เพิ่มสิทธิ์</div>
+                            <div><span class="checkbox-box"></span> เปลี่ยนแปลงสิทธิ์</div>
+                            <div><span class="checkbox-box"></span> ต่ออายุสิทธิ์</div>
+                            <div><span class="checkbox-box"></span> ระงับสิทธิ์</div>
+                            <div><span class="checkbox-box"></span> ลบสิทธิ์</div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="label">Authentication <span class="required">*</span></td>
+                    <td>
+                        <div style="font-size: 14px;">
+                            <span class="checkbox-box"></span> Client Credential
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="label">วัตถุประสงค์และรายละเอียดการใช้งาน <span class="required">*</span></td>
+                    <td>
+                        <div class="dotted-line-full"></div>
+                        <div class="dotted-line-full"></div>
+                        <div class="dotted-line-full"></div>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="label">วันเริ่มต้นใช้งาน <span class="required">*</span></td>
+                    <td>
+                        วันที่ <span class="dotted-line" style="min-width: 50px;"></span>
+                        เดือน <span class="dotted-line" style="min-width: 120px;"></span>
+                        พ.ศ. <span class="dotted-line" style="min-width: 80px;"></span>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="label">วันที่สิ้นสุดใช้งาน <span class="required">*</span></td>
+                    <td>
+                        วันที่ <span class="dotted-line" style="min-width: 50px;"></span>
+                        เดือน <span class="dotted-line" style="min-width: 120px;"></span>
+                        พ.ศ. <span class="dotted-line" style="min-width: 80px;"></span>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="label">IP Address / Domain ที่เชื่อมต่อระบบ <span class="required">*</span></td>
+                    <td>
+                        <div class="dotted-line-full"></div>
+                        <div class="dotted-line-full"></div>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="label">Transaction / Day <span class="required">*</span></td>
+                    <td>
+                        <div class="dotted-line-full"></div>
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section section-2">
+            <div class="section-title">๓. ข้อมูลหน่วยงานผู้ขอใช้งาน</div>
+            <table>
+                <tr>
+                    <td class="label">ชื่อหน่วยงาน/องค์กร <span class="required">*</span></td>
+                    <td>
+                        <div class="dotted-line-full"></div>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="label">ประเภทหน่วยงาน <span class="required">*</span></td>
+                    <td>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 5px; font-size: 14px;">
+                            <div><span class="checkbox-box"></span> โรงพยาบาล</div>
+                            <div><span class="checkbox-box"></span> หน่วยงานราชการ</div>
+                            <div><span class="checkbox-box"></span> สถานีอนามัย/ศูนย์สุขภาพ</div>
+                            <div><span class="checkbox-box"></span> องค์กรปกครองส่วนท้องถิ่น</div>
+                            <div><span class="checkbox-box"></span> มูลนิธิ/หน่วยกู้ชีพ</div>
+                            <div><span class="checkbox-box"></span> สถาบันการศึกษา</div>
+                            <div><span class="checkbox-box"></span> เอกชน</div>
+                            <div><span class="checkbox-box"></span> อื่น ๆ <span class="dotted-line"
+                                    style="min-width: 80px;"></span></div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="label">ที่อยู่หน่วยงาน <span class="required">*</span></td>
+                    <td>
+                        <div class="dotted-line-full"></div>
+                        <div class="dotted-line-full"></div>
+                        <div class="dotted-line-full"></div>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="label">เบอร์โทรศัพท์หน่วยงาน</td>
+                    <td>
+                        <div class="dotted-line-full"></div>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="label">เว็บไซต์หน่วยงาน (ถ้ามี)</td>
+                    <td>
+                        <div class="dotted-line-full"></div>
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section">
+            <div class="section-title">๔. ข้อมูลผู้ประสานงานหลัก</div>
+            <table>
+                <tr>
+                    <td class="label">ชื่อ-นามสกุล <span class="required">*</span></td>
+                    <td>
+                        <div class="dotted-line-full"></div>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="label">ตำแหน่ง <span class="required">*</span></td>
+                    <td>
+                        <div class="dotted-line-full"></div>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="label">เบอร์โทรศัพท์มือถือ <span class="required">*</span></td>
+                    <td>
+                        <div class="dotted-line-full"></div>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="label">อีเมล <span class="required">*</span></td>
+                    <td>
+                        <div class="dotted-line-full"></div>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="label">Line ID (ถ้ามี)</td>
+                    <td>
+                        <div class="dotted-line-full"></div>
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="declaration">
+            <strong>คำรับรอง:</strong> ข้าพเจ้าขอรับรองว่าข้อมูลที่แจ้งข้างต้นเป็นความจริงทุกประการ
+            และจะใช้งานแพลตฟอร์มของสถาบันการแพทย์ฉุกเฉินแห่งชาติตามวัตถุประสงค์ที่แจ้งไว้เท่านั้น
+            พร้อมทั้งปฏิบัติตามข้อกำหนดและเงื่อนไขการใช้งานที่ สพฉ. กำหนดอย่างเคร่งครัด
+            รวมถึงรักษาความลับของข้อมูลและไม่นำข้อมูลไปใช้ในทางที่ผิดกฎหมายหรือขัดต่อจริยธรรม
+        </div>
+
+        <div class="signature-section">
+            <div class="signature-box">
+                <div class="signature-title">ผู้ขอใช้งาน</div>
+                <div style="text-align: center; font-size: 13px; color: transparent; margin-bottom: 8px;">.</div>
+                <div class="signature-line"></div>
+                <div class="signature-label">
+                    ( <span class="dotted-line" style="min-width: 200px;"></span> )
+                </div>
+                <div class="signature-label" style="margin-top: 8px;">
+                    ตำแหน่ง <span class="dotted-line" style="min-width: 150px;"></span>
+                </div>
+                <div class="signature-label" style="margin-top: 8px;">
+                    วันที่ <span class="dotted-line" style="min-width: 180px;"></span>
+                </div>
+            </div>
+
+            <div class="signature-box">
+                <div class="signature-title">ผู้รับเรื่อง</div>
+                <div style="text-align: center; font-size: 13px; color: #1e3a8a; margin-bottom: 8px;">
+                    สำนักดิจิทัลการแพทย์ฉุกเฉิน</div>
+                <div class="signature-line"></div>
+                <div class="signature-label">
+                    ( <span class="dotted-line" style="min-width: 200px;"></span> )
+                </div>
+                <div class="signature-label" style="margin-top: 8px;">
+                    ตำแหน่ง <span class="dotted-line" style="min-width: 150px;"></span>
+                </div>
+                <div class="signature-label" style="margin-top: 8px;">
+                    วันที่ <span class="dotted-line" style="min-width: 180px;"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-info">
+            <strong>ข้อมูลติดต่อสอบถาม:</strong> สำนักดิจิทัลการแพทย์ฉุกเฉิน | โทร. ๐๒-๘๗๒-๑๖๐๐ | อีเมล: dde@niems.go.th
+        </div>
+    </div>
+
+    <button class="print-button no-print" onclick="window.print()">
+        🖨️ พิมพ์เอกสาร / บันทึก PDF
+    </button>
+</body>
+
+</html>
